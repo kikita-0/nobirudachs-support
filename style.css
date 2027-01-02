@@ -16,5 +16,7 @@ nav a{margin-right:16px}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--soft);font-size:13px}
 :lang(ko) body{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
 :lang(zh-Hant) body{font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+:lang(zh-Hans) body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+:lang(th) body{font-family:"Thonburi","Leelawadee UI","Noto Sans Thai",system-ui,sans-serif}
 nav{line-height:2.1}
 nav a{display:inline-block}
